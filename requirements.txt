@@ -1,0 +1,10 @@
+# Main Google Colab environment (TFJS converter runs in separate Python 3.11 venv).
+tensorflow==2.21.0
+kagglehub==1.0.3
+numpy==2.4.6
+pandas==2.2.3
+Pillow==11.3.0
+matplotlib==3.10.0
+scikit-learn==1.6.1
+PyYAML==6.0.3
+uv
